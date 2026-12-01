@@ -1,0 +1,60 @@
+File: TestLongPostprocessing
+Type: cpu
+Showing nodes accounting for 40326ms, 93.63% of 43069ms total
+Dropped 784 nodes (cum <= 215.34ms)
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%    43058ms   100%  __libc_start_call_main
+         0     0%     0%    43058ms   100%  __libc_start_main_impl
+         0     0%     0%    43058ms   100%  _start
+         0     0%     0%    43055ms   100%  CxxTest::ErrorFormatter::run (inline)
+         0     0%     0%    43055ms   100%  CxxTest::TestRunner::runAllTests (inline)
+         0     0%     0%    43055ms   100%  CxxTest::TestRunner::runWorld (inline)
+         0     0%     0%    43055ms   100%  main
+         0     0%     0%    43014ms 99.87%  CxxTest::TestRunner::runSuite (inline)
+         0     0%     0%    43014ms 99.87%  CxxTest::TestRunner::runTest (inline)
+         0     0%     0%    43014ms 99.87%  TestLongPostprocessing::Test2DSimulations
+         0     0%     0%    42971ms 99.77%  AbstractCardiacProblem::Solve
+       5ms 0.012% 0.012%    42883ms 99.57%  AbstractDynamicLinearPdeSolver::Solve
+     144ms  0.33%  0.35%    37885ms 87.96%  AbstractCardiacTissue::SolveCellSystems
+     186ms  0.43%  0.78%    27365ms 63.54%  AbstractCardiacCell::ComputeExceptVoltage
+     369ms  0.86%  1.63%    26026ms 60.43%  AbstractOneStepIvpOdeSolver::InternalSolve
+    3420ms  7.94%  9.58%    23882ms 55.45%  EulerIvpOdeSolver::CalculateNextYValue
+    7832ms 18.18% 27.76%    20306ms 47.15%  CellLuoRudy1991FromCellML::EvaluateYDerivatives
+    4685ms 10.88% 38.64%    12940ms 30.04%  __GI___exp
+     243ms  0.56% 39.20%     8819ms 20.48%  AbstractCardiacTissue::UpdateCaches (inline)
+    3733ms  8.67% 47.87%     8352ms 19.39%  CellLuoRudy1991FromCellML::GetIIonic
+    7112ms 16.51% 64.38%     7224ms 16.77%  __ieee754_exp_fma
+       2ms 0.0046% 64.39%     3140ms  7.29%  LinearSystem::Solve
+       2ms 0.0046% 64.39%     2937ms  6.82%  KSPSolve
+       6ms 0.014% 64.41%     2935ms  6.81%  KSPSolve_Private
+       5ms 0.012% 64.42%     2917ms  6.77%  KSPSolve_CG
+      59ms  0.14% 64.55%     2338ms  5.43%  std::pow (inline)
+     106ms  0.25% 64.80%     2249ms  5.22%  __pow
+     143ms  0.33% 65.13%     2118ms  4.92%  __ieee754_pow_fma
+    2006ms  4.66% 69.79%     2006ms  4.66%  [libchaste_heart.so]
+     790ms  1.83% 71.62%     1827ms  4.24%  MonodomainSolver::SetupLinearSystem
+       4ms 0.0093% 71.63%     1556ms  3.61%  PCApply
+       2ms 0.0046% 71.64%     1545ms  3.59%  PCApply_BJacobi_Singleblock
+         0     0% 71.64%     1501ms  3.49%  KSPSolve_PREONLY
+       6ms 0.014% 71.65%     1493ms  3.47%  MatSolve
+         0     0% 71.65%     1493ms  3.47%  PCApply_ICC
+    1470ms  3.41% 75.07%     1487ms  3.45%  MatSolve_SeqSBAIJ_1_NaturalOrdering
+     788ms  1.83% 76.90%     1196ms  2.78%  CellLuoRudy1991FromCellML::VerifyStateVariables
+      10ms 0.023% 76.92%     1192ms  2.77%  MatMult
+    1181ms  2.74% 79.66%     1182ms  2.74%  MatMult_SeqAIJ
+         0     0% 79.66%     1171ms  2.72%  KSP_PCApply.lto_priv.7
+    1118ms  2.60% 82.26%     1118ms  2.60%  [libm.so.6]
+     893ms  2.07% 84.33%      985ms  2.29%  exp_inline (inline)
+     967ms  2.25% 86.58%      967ms  2.25%  log_inline (inline)
+     241ms  0.56% 87.13%      931ms  2.16%  TimeStepper::AdvanceOneTimeStep
+     793ms  1.84% 88.98%      793ms  1.84%  TimeStepper::CalculateNextTime
+     484ms  1.12% 90.10%      484ms  1.12%  [libchaste_ode.so]
+       1ms 0.0023% 90.10%      483ms  1.12%  KSPConvergedDefault
+     483ms  1.12% 91.22%      483ms  1.12%  __ieee754_log_fma
+       1ms 0.0023% 91.23%      390ms  0.91%  KSP_PCApply
+     116ms  0.27% 91.50%      378ms  0.88%  AbstractCardiacCell::SetVoltage (partial-inline)
+     349ms  0.81% 92.31%      349ms  0.81%  ddot_
+     130ms   0.3% 92.61%      345ms   0.8%  TimeStepper::TimeStepper
+     203ms  0.47% 93.08%      299ms  0.69%  AbstractOneStepIvpOdeSolver::Solve
+     164ms  0.38% 93.46%      274ms  0.64%  AbstractIvpOdeSolver::SolveAndUpdateStateVariable
+      74ms  0.17% 93.63%      222ms  0.52%  AbstractCardiacCellInterface::SetVoltageDerivativeToZero
