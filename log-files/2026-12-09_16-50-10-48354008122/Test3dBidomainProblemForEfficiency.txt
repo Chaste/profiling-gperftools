@@ -1,0 +1,61 @@
+File: Test3dBidomainProblemForEfficiency
+Type: cpu
+Showing nodes accounting for 10722ms, 90.18% of 11889ms total
+Dropped 507 nodes (cum <= 59.45ms)
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%    11879ms 99.92%  __libc_start_call_main
+         0     0%     0%    11879ms 99.92%  __libc_start_main_impl
+         0     0%     0%    11879ms 99.92%  _start
+         0     0%     0%    11876ms 99.89%  CxxTest::ErrorFormatter::run (inline)
+         0     0%     0%    11876ms 99.89%  CxxTest::TestRunner::runAllTests (inline)
+         0     0%     0%    11876ms 99.89%  CxxTest::TestRunner::runWorld (inline)
+         0     0%     0%    11876ms 99.89%  main
+         0     0%     0%    11835ms 99.55%  CxxTest::TestRunner::runSuite (inline)
+         0     0%     0%    11835ms 99.55%  CxxTest::TestRunner::runTest (inline)
+         0     0%     0%    11835ms 99.55%  Test3dBidomainProblemForEfficiency::TestBidomain3d
+         0     0%     0%    11826ms 99.47%  AbstractCardiacProblem::Solve
+       2ms 0.017% 0.017%    11808ms 99.32%  AbstractDynamicLinearPdeSolver::Solve
+      10ms 0.084%   0.1%     9734ms 81.87%  AbstractCardiacTissue::SolveCellSystems
+      19ms  0.16%  0.26%     8888ms 74.76%  AbstractCardiacCell::ComputeExceptVoltage
+     155ms  1.30%  1.56%     8730ms 73.43%  AbstractOneStepIvpOdeSolver::InternalSolve
+     468ms  3.94%  5.50%     8115ms 68.26%  EulerIvpOdeSolver::CalculateNextYValue
+    2092ms 17.60% 23.10%     7529ms 63.33%  CellLuoRudy1991FromCellML::EvaluateYDerivatives
+    2395ms 20.14% 43.24%     5324ms 44.78%  __GI___exp
+    2620ms 22.04% 65.28%     2808ms 23.62%  __ieee754_exp_fma
+       1ms 0.0084% 65.29%     1733ms 14.58%  LinearSystem::Solve
+         0     0% 65.29%     1690ms 14.21%  KSPSolve
+       9ms 0.076% 65.36%     1690ms 14.21%  KSPSolve_Private
+       1ms 0.0084% 65.37%     1645ms 13.84%  KSPSolve_SYMMLQ
+         0     0% 65.37%     1067ms  8.97%  PCApply
+       3ms 0.025% 65.40%     1062ms  8.93%  PCApply_BJacobi_Singleblock
+         0     0% 65.40%      904ms  7.60%  KSPSolve_PREONLY (partial-inline)
+         0     0% 65.40%      857ms  7.21%  MatSolve
+     849ms  7.14% 72.54%      857ms  7.21%  MatSolve_SeqSBAIJ_1_NaturalOrdering
+         0     0% 72.54%      857ms  7.21%  PCApply_ICC
+       1ms 0.0084% 72.55%      767ms  6.45%  KSP_PCApply.lto_priv.18
+      12ms   0.1% 72.65%      670ms  5.64%  AbstractCardiacTissue::UpdateCaches (inline)
+     227ms  1.91% 74.56%      636ms  5.35%  CellLuoRudy1991FromCellML::GetIIonic
+       1ms 0.0084% 74.56%      479ms  4.03%  MatMult
+       7ms 0.059% 74.62%      478ms  4.02%  MatMult_SeqAIJ
+     467ms  3.93% 78.55%      477ms  4.01%  MatMult_SeqAIJ_Inode (inline)
+       1ms 0.0084% 78.56%      392ms  3.30%  KSPConvergedDefault
+         0     0% 78.56%      370ms  3.11%  KSP_PCApply (partial-inline)
+      57ms  0.48% 79.04%      284ms  2.39%  BidomainSolver::SetupLinearSystem
+     241ms  2.03% 81.07%      241ms  2.03%  __ieee754_log_fma
+     107ms   0.9% 81.97%      216ms  1.82%  TimeStepper::AdvanceOneTimeStep
+       4ms 0.034% 82.00%      194ms  1.63%  std::pow (inline)
+      10ms 0.084% 82.08%      190ms  1.60%  __pow
+      48ms   0.4% 82.49%      180ms  1.51%  top12 (inline)
+      23ms  0.19% 82.68%      178ms  1.50%  __ieee754_pow_fma
+     144ms  1.21% 83.89%      144ms  1.21%  asuint64 (inline)
+      70ms  0.59% 84.48%      135ms  1.14%  CellLuoRudy1991FromCellML::VerifyStateVariables
+     125ms  1.05% 85.53%      125ms  1.05%  TimeStepper::CalculateNextTime
+     123ms  1.03% 86.57%      123ms  1.03%  [libm.so.6]
+       1ms 0.0084% 86.58%      109ms  0.92%  MatNullSpaceRemove
+         0     0% 86.58%      109ms  0.92%  VecDuplicate
+      96ms  0.81% 87.38%       96ms  0.81%  log_inline (inline)
+      88ms  0.74% 88.12%       88ms  0.74%  TimeStepper::GetNextTimeStep
+      80ms  0.67% 88.80%       80ms  0.67%  [libchaste_heart.so]
+      71ms   0.6% 89.39%       71ms   0.6%  ddot_
+      32ms  0.27% 89.66%       70ms  0.59%  TimeStepper::TimeStepper
+      62ms  0.52% 90.18%       62ms  0.52%  std::vector::operator[] (inline)
