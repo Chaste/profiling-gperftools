@@ -1,0 +1,64 @@
+File: TestLongPostprocessing
+Type: cpu
+Showing nodes accounting for 40193ms, 93.49% of 42990ms total
+Dropped 753 nodes (cum <= 214.95ms)
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%    42971ms   100%  __libc_start_call_main
+         0     0%     0%    42971ms   100%  __libc_start_main_impl
+         0     0%     0%    42971ms   100%  _start
+         0     0%     0%    42968ms 99.95%  CxxTest::ErrorFormatter::run (inline)
+         0     0%     0%    42968ms 99.95%  CxxTest::TestRunner::runAllTests (inline)
+         0     0%     0%    42968ms 99.95%  CxxTest::TestRunner::runWorld (inline)
+         0     0%     0%    42968ms 99.95%  main
+         0     0%     0%    42925ms 99.85%  CxxTest::TestRunner::runSuite (inline)
+         0     0%     0%    42925ms 99.85%  CxxTest::TestRunner::runTest (inline)
+         0     0%     0%    42925ms 99.85%  TestLongPostprocessing::Test2DSimulations
+         0     0%     0%    42880ms 99.74%  AbstractCardiacProblem::Solve
+       2ms 0.0047% 0.0047%    42794ms 99.54%  AbstractDynamicLinearPdeSolver::Solve
+      92ms  0.21%  0.22%    37632ms 87.54%  AbstractCardiacTissue::SolveCellSystems
+     216ms   0.5%  0.72%    27230ms 63.34%  AbstractCardiacCell::ComputeExceptVoltage
+     371ms  0.86%  1.58%    25880ms 60.20%  AbstractOneStepIvpOdeSolver::InternalSolve
+    3342ms  7.77%  9.36%    23823ms 55.42%  EulerIvpOdeSolver::CalculateNextYValue
+    7721ms 17.96% 27.32%    20299ms 47.22%  CellLuoRudy1991FromCellML::EvaluateYDerivatives
+    4716ms 10.97% 38.29%    12994ms 30.23%  __GI___exp
+     234ms  0.54% 38.83%     8802ms 20.47%  AbstractCardiacTissue::UpdateCaches (inline)
+    3682ms  8.56% 47.40%     8333ms 19.38%  CellLuoRudy1991FromCellML::GetIIonic
+    7142ms 16.61% 64.01%     7239ms 16.84%  __ieee754_exp_fma
+       6ms 0.014% 64.02%     3238ms  7.53%  LinearSystem::Solve
+       1ms 0.0023% 64.03%     3066ms  7.13%  KSPSolve
+       5ms 0.012% 64.04%     3065ms  7.13%  KSPSolve_Private
+       8ms 0.019% 64.06%     3055ms  7.11%  KSPSolve_CG
+      89ms  0.21% 64.26%     2372ms  5.52%  std::pow (inline)
+     115ms  0.27% 64.53%     2260ms  5.26%  __pow
+     122ms  0.28% 64.82%     2126ms  4.95%  __ieee754_pow_fma
+    2034ms  4.73% 69.55%     2034ms  4.73%  [libchaste_heart.so]
+     726ms  1.69% 71.24%     1893ms  4.40%  MonodomainSolver::SetupLinearSystem
+       3ms 0.007% 71.24%     1590ms  3.70%  PCApply
+         0     0% 71.24%     1583ms  3.68%  PCApply_BJacobi_Singleblock
+         0     0% 71.24%     1551ms  3.61%  KSPSolve_PREONLY
+       1ms 0.0023% 71.24%     1544ms  3.59%  PCApply_ICC
+       5ms 0.012% 71.26%     1543ms  3.59%  MatSolve
+    1513ms  3.52% 74.78%     1538ms  3.58%  MatSolve_SeqSBAIJ_1_NaturalOrdering
+       1ms 0.0023% 74.78%     1266ms  2.94%  MatMult
+    1262ms  2.94% 77.71%     1265ms  2.94%  MatMult_SeqAIJ
+     716ms  1.67% 79.38%     1158ms  2.69%  CellLuoRudy1991FromCellML::VerifyStateVariables
+       1ms 0.0023% 79.38%     1148ms  2.67%  KSP_PCApply.lto_priv.7
+    1129ms  2.63% 82.01%     1129ms  2.63%  [libm.so.6]
+    1033ms  2.40% 84.41%     1033ms  2.40%  log_inline (inline)
+     853ms  1.98% 86.39%      941ms  2.19%  exp_inline (inline)
+     241ms  0.56% 86.96%      908ms  2.11%  TimeStepper::AdvanceOneTimeStep
+     735ms  1.71% 88.66%      735ms  1.71%  TimeStepper::CalculateNextTime
+       4ms 0.0093% 88.67%      548ms  1.27%  KSPConvergedDefault
+     495ms  1.15% 89.83%      495ms  1.15%  __ieee754_log_fma
+     468ms  1.09% 90.91%      468ms  1.09%  [libchaste_ode.so]
+         0     0% 90.91%      446ms  1.04%  KSP_PCApply
+     423ms  0.98% 91.90%      423ms  0.98%  ddot_
+     215ms   0.5% 92.40%      331ms  0.77%  AbstractIvpOdeSolver::SolveAndUpdateStateVariable
+     128ms   0.3% 92.70%      324ms  0.75%  TimeStepper::TimeStepper
+     106ms  0.25% 92.94%      323ms  0.75%  AbstractCardiacCell::SetVoltage (partial-inline)
+     232ms  0.54% 93.48%      297ms  0.69%  AbstractOneStepIvpOdeSolver::Solve
+       1ms 0.0023% 93.48%      251ms  0.58%  VecTDot
+         0     0% 93.48%      247ms  0.57%  VecTDot_Seq
+       1ms 0.0023% 93.49%      247ms  0.57%  VecXDot_Seq_Private.constprop.0
+       2ms 0.0047% 93.49%      246ms  0.57%  VecNorm
+       1ms 0.0023% 93.49%      237ms  0.55%  VecNorm_Seq
