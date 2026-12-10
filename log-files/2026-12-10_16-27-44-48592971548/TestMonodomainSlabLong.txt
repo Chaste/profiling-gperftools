@@ -1,0 +1,116 @@
+File: TestMonodomainSlabLong
+Type: cpu
+Showing nodes accounting for 12298ms, 83.78% of 14679ms total
+Dropped 798 nodes (cum <= 73.39ms)
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%    14670ms 99.94%  __libc_start_call_main
+         0     0%     0%    14670ms 99.94%  __libc_start_main_impl
+         0     0%     0%    14670ms 99.94%  _start
+         0     0%     0%    14667ms 99.92%  CxxTest::ErrorFormatter::run (inline)
+         0     0%     0%    14667ms 99.92%  CxxTest::TestRunner::runAllTests (inline)
+         0     0%     0%    14667ms 99.92%  CxxTest::TestRunner::runWorld (inline)
+         0     0%     0%    14667ms 99.92%  main
+         0     0%     0%    14628ms 99.65%  CxxTest::TestRunner::runSuite (inline)
+         0     0%     0%    14628ms 99.65%  CxxTest::TestRunner::runTest (inline)
+         0     0%     0%    14628ms 99.65%  TestMonodomainSlabLong::TestMonodomainSlabLongWithCornerNodesStimulated
+       1ms 0.0068% 0.0068%    14605ms 99.50%  AbstractCardiacProblem::Solve
+         0     0% 0.0068%    11466ms 78.11%  AbstractDynamicLinearPdeSolver::Solve
+      55ms  0.37%  0.38%     9249ms 63.01%  AbstractCardiacTissue::SolveCellSystems
+     112ms  0.76%  1.14%     5771ms 39.31%  AbstractCardiacCell::ComputeExceptVoltage
+     180ms  1.23%  2.37%     4984ms 33.95%  AbstractOneStepIvpOdeSolver::InternalSolve
+     186ms  1.27%  3.64%     4183ms 28.50%  EulerIvpOdeSolver::CalculateNextYValue
+     901ms  6.14%  9.78%     3934ms 26.80%  CellLuoRudy1991FromCellML::EvaluateYDerivatives
+    1761ms 12.00% 21.77%     3614ms 24.62%  __GI___exp
+       1ms 0.0068% 21.78%     3070ms 20.91%  MonodomainProblem::WriteOneStep
+       2ms 0.014% 21.79%     2911ms 19.83%  Hdf5DataWriter::PutVector
+       1ms 0.0068% 21.80%     2899ms 19.75%  H5Dwrite
+       3ms  0.02% 21.82%     2872ms 19.57%  H5D__write
+     101ms  0.69% 22.51%     2598ms 17.70%  AbstractCardiacTissue::UpdateCaches (inline)
+     741ms  5.05% 27.56%     2454ms 16.72%  CellLuoRudy1991FromCellML::GetIIonic
+    1662ms 11.32% 38.88%     1794ms 12.22%  __ieee754_exp_fma
+         0     0% 38.88%     1518ms 10.34%  H5D__chunk_collective_write
+      26ms  0.18% 39.06%     1518ms 10.34%  H5F_set_coll_metadata_reads
+         0     0% 39.06%     1290ms  8.79%  LinearSystem::Solve
+      17ms  0.12% 39.17%     1278ms  8.71%  H5FD_s3comms_uriencode
+      10ms 0.068% 39.24%     1243ms  8.47%  H5D__chunk_cacheable
+         0     0% 39.24%     1153ms  7.85%  KSPSolve
+       6ms 0.041% 39.28%     1153ms  7.85%  KSPSolve_Private
+       3ms  0.02% 39.30%     1140ms  7.77%  KSPSolve_CG
+     411ms  2.80% 42.10%     1038ms  7.07%  H5S_select_iterate
+     403ms  2.75% 44.85%      909ms  6.19%  MonodomainSolver::SetupLinearSystem
+       9ms 0.061% 44.91%      870ms  5.93%  std::pow (inline)
+      84ms  0.57% 45.48%      860ms  5.86%  __pow
+         0     0% 45.48%      844ms  5.75%  H5F_block_write
+       3ms  0.02% 45.50%      844ms  5.75%  H5PB_write
+      31ms  0.21% 45.71%      842ms  5.74%  <unknown>
+       1ms 0.0068% 45.72%      841ms  5.73%  H5F__accum_write
+         0     0% 45.72%      840ms  5.72%  H5FD_write
+      79ms  0.54% 46.26%      776ms  5.29%  __ieee754_pow_fma
+       4ms 0.027% 46.28%      753ms  5.13%  H5D__mpio_select_write
+     315ms  2.15% 48.43%      669ms  4.56%  CellLuoRudy1991FromCellML::VerifyStateVariables
+      76ms  0.52% 48.95%      652ms  4.44%  H5D__chunk_set_sizes
+       1ms 0.0068% 48.95%      648ms  4.41%  PMPI_File_write_at_all
+     622ms  4.24% 53.19%      623ms  4.24%  __GI_pwritev64
+       2ms 0.014% 53.21%      616ms  4.20%  PCApply
+         0     0% 53.21%      612ms  4.17%  PCApply_BJacobi_Singleblock
+       3ms  0.02% 53.23%      589ms  4.01%  KSPSolve_PREONLY
+         0     0% 53.23%      580ms  3.95%  MatSolve
+     575ms  3.92% 57.14%      580ms  3.95%  MatSolve_SeqSBAIJ_1_NaturalOrdering
+         0     0% 57.14%      580ms  3.95%  PCApply_ICC
+       3ms  0.02% 57.16%      530ms  3.61%  MatMult
+     526ms  3.58% 60.75%      527ms  3.59%  MatMult_SeqAIJ
+      51ms  0.35% 61.09%      520ms  3.54%  H5S_mpio_space_type
+       4ms 0.027% 61.12%      415ms  2.83%  KSP_PCApply.lto_priv.7
+     354ms  2.41% 63.53%      354ms  2.41%  log_inline (inline)
+     137ms  0.93% 64.47%      304ms  2.07%  TimeStepper::TimeStepper
+     299ms  2.04% 66.50%      304ms  2.07%  exp_inline (inline)
+       3ms  0.02% 66.52%      296ms  2.02%  KSPConvergedDefault
+      53ms  0.36% 66.88%      218ms  1.49%  __GI___libc_malloc
+     209ms  1.42% 68.31%      209ms  1.42%  [libchaste_heart.so]
+         0     0% 68.31%      207ms  1.41%  KSP_PCApply
+     170ms  1.16% 69.47%      207ms  1.41%  _int_malloc
+     154ms  1.05% 70.52%      198ms  1.35%  AbstractOneStepIvpOdeSolver::Solve
+      34ms  0.23% 70.75%      182ms  1.24%  __GI___libc_free
+      10ms 0.068% 70.82%      180ms  1.23%  MPI_Type_free
+      87ms  0.59% 71.41%      179ms  1.22%  AbstractCardiacCellInterface::SetVoltageDerivativeToZero
+       5ms 0.034% 71.44%      179ms  1.22%  ompi_datatype_create
+      10ms 0.068% 71.51%      178ms  1.21%  ompi_datatype_destroy
+     148ms  1.01% 72.52%      174ms  1.19%  AbstractIvpOdeSolver::SolveAndUpdateStateVariable
+     174ms  1.19% 73.70%      174ms  1.19%  std::isinf (inline)
+     110ms  0.75% 74.45%      173ms  1.18%  top12 (inline)
+     170ms  1.16% 75.61%      170ms  1.16%  TimeStepper::CalculateNextTime
+      16ms  0.11% 75.72%      163ms  1.11%  H5VM_chunk_index
+       2ms 0.014% 75.73%      158ms  1.08%  Hdf5DataWriter::PutUnlimitedVariable
+      10ms 0.068% 75.80%      156ms  1.06%  ompi_info_register_framework_params
+      38ms  0.26% 76.06%      154ms  1.05%  ompi_datatype_release_args
+      17ms  0.12% 76.18%      147ms  1.00%  H5S_set_version
+      61ms  0.42% 76.59%      146ms  0.99%  _int_free
+      30ms   0.2% 76.80%      141ms  0.96%  AbstractCardiacCell::SetVoltage (partial-inline)
+     131ms  0.89% 77.69%      131ms  0.89%  ddot_
+      53ms  0.36% 78.05%      130ms  0.89%  H5VM_array_calc
+       4ms 0.027% 78.08%      128ms  0.87%  PMPI_Type_create_resized
+      70ms  0.48% 78.55%      123ms  0.84%  H5S_hyper_add_span_element
+       1ms 0.0068% 78.56%      121ms  0.82%  PMPI_File_set_view
+         0     0% 78.56%      119ms  0.81%  VecDuplicate
+       7ms 0.048% 78.61%      119ms  0.81%  VecDuplicate_MPI
+     114ms  0.78% 79.39%      114ms  0.78%  __ieee754_log_fma
+       1ms 0.0068% 79.39%      114ms  0.78%  ompi_datatype_duplicate
+     109ms  0.74% 80.13%      109ms  0.74%  __memcpy_avx_unaligned_erms
+      52ms  0.35% 80.49%      105ms  0.72%  std::__cxx11::basic_string::basic_string
+       2ms 0.014% 80.50%      103ms   0.7%  VecNorm
+         0     0% 80.50%       95ms  0.65%  VecNorm_Seq
+       3ms  0.02% 80.52%       93ms  0.63%  opal_datatype_create_desc
+      30ms   0.2% 80.73%       92ms  0.63%  __libc_calloc
+      67ms  0.46% 81.18%       88ms   0.6%  AbstractParameterisedSystem::GetAnyVariable
+      51ms  0.35% 81.53%       87ms  0.59%  AbstractCardiacCell::GetVoltage (partial-inline)
+      78ms  0.53% 82.06%       86ms  0.59%  AbstractParameterisedSystem::SetAnyVariable
+      51ms  0.35% 82.41%       86ms  0.59%  TimeStepper::AdvanceOneTimeStep
+      27ms  0.18% 82.59%       84ms  0.57%  ompi_datatype_set_args
+      83ms  0.57% 83.16%       83ms  0.57%  H5VM_chunk_index_scaled
+       5ms 0.034% 83.19%       83ms  0.57%  MPI_Type_create_hindexed
+       5ms 0.034% 83.23%       82ms  0.56%  PMPI_Type_vector
+       2ms 0.014% 83.24%       76ms  0.52%  MPI_Type_contiguous
+       1ms 0.0068% 83.25%       76ms  0.52%  VecCreate
+       1ms 0.0068% 83.25%       75ms  0.51%  H5D__chunk_allocated
+      75ms  0.51% 83.77%       75ms  0.51%  std::vector::operator[] (inline)
+       2ms 0.014% 83.78%       74ms   0.5%  VecTDot
