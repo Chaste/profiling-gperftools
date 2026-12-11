@@ -1,0 +1,99 @@
+File: Test3dBidomainProblemWithMetisForEfficiency
+Type: cpu
+Showing nodes accounting for 3214ms, 89.80% of 3579ms total
+Dropped 399 nodes (cum <= 17.89ms)
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%     3571ms 99.78%  __libc_start_call_main
+         0     0%     0%     3571ms 99.78%  __libc_start_main_impl
+         0     0%     0%     3571ms 99.78%  _start
+         0     0%     0%     3568ms 99.69%  CxxTest::ErrorFormatter::run (inline)
+         0     0%     0%     3568ms 99.69%  CxxTest::TestRunner::runAllTests (inline)
+         0     0%     0%     3568ms 99.69%  CxxTest::TestRunner::runWorld (inline)
+         0     0%     0%     3568ms 99.69%  main
+         0     0%     0%     3529ms 98.60%  CxxTest::TestRunner::runSuite (inline)
+         0     0%     0%     3529ms 98.60%  CxxTest::TestRunner::runTest (inline)
+         0     0%     0%     3529ms 98.60%  Test3dBidomainProblemWithMetisForEfficiency::TestBidomain3d
+         0     0%     0%     3523ms 98.44%  AbstractCardiacProblem::Solve
+         0     0%     0%     3518ms 98.30%  AbstractDynamicLinearPdeSolver::Solve
+       5ms  0.14%  0.14%     1571ms 43.89%  AbstractCardiacTissue::SolveCellSystems
+         0     0%  0.14%     1468ms 41.02%  LinearSystem::Solve
+         0     0%  0.14%     1452ms 40.57%  KSPSolve
+       2ms 0.056%   0.2%     1452ms 40.57%  KSPSolve_Private
+       1ms 0.028%  0.22%     1416ms 39.56%  KSPSolve_SYMMLQ
+       3ms 0.084%  0.31%      903ms 25.23%  MatMult
+      44ms  1.23%  1.54%      891ms 24.90%  MatMult_SeqAIJ (partial-inline)
+      11ms  0.31%  1.84%      887ms 24.78%  AbstractCardiacCell::ComputeExceptVoltage
+     844ms 23.58% 25.43%      851ms 23.78%  MatMult_SeqAIJ_Inode (inline)
+      14ms  0.39% 25.82%      805ms 22.49%  AbstractOneStepIvpOdeSolver::InternalSolve
+         0     0% 25.82%      709ms 19.81%  PCApply
+         0     0% 25.82%      707ms 19.75%  PCApply_BJacobi_Singleblock
+      74ms  2.07% 27.88%      696ms 19.45%  EulerIvpOdeSolver::CalculateNextYValue
+     221ms  6.17% 34.06%      621ms 17.35%  CellLuoRudy1991FromCellML::EvaluateYDerivatives
+         0     0% 34.06%      603ms 16.85%  KSPSolve_PREONLY (partial-inline)
+       3ms 0.084% 34.14%      573ms 16.01%  MatSolve
+         0     0% 34.14%      573ms 16.01%  PCApply_ICC
+     562ms 15.70% 49.85%      566ms 15.81%  MatSolve_SeqSBAIJ_1_NaturalOrdering (partial-inline)
+      12ms  0.34% 50.18%      565ms 15.79%  AbstractCardiacTissue::UpdateCaches (inline)
+     247ms  6.90% 57.08%      542ms 15.14%  CellLuoRudy1991FromCellML::GetIIonic
+         0     0% 57.08%      504ms 14.08%  KSP_PCApply.lto_priv.18
+      26ms  0.73% 57.81%      463ms 12.94%  BidomainSolver::SetupLinearSystem
+     167ms  4.67% 62.48%      459ms 12.82%  __GI___exp
+         0     0% 62.48%      260ms  7.26%  KSPConvergedDefault
+         0     0% 62.48%      259ms  7.24%  KSP_PCApply (partial-inline)
+     251ms  7.01% 69.49%      253ms  7.07%  __ieee754_exp_fma
+       1ms 0.028% 69.52%      162ms  4.53%  std::pow (inline)
+      11ms  0.31% 69.82%      158ms  4.41%  __pow
+      11ms  0.31% 70.13%      146ms  4.08%  __ieee754_pow_fma
+     100ms  2.79% 72.93%      100ms  2.79%  [libchaste_heart.so]
+       2ms 0.056% 72.98%       93ms  2.60%  MatNullSpaceRemove
+      62ms  1.73% 74.71%       89ms  2.49%  CellLuoRudy1991FromCellML::VerifyStateVariables
+      16ms  0.45% 75.16%       77ms  2.15%  MPI_Wtime
+      64ms  1.79% 76.95%       67ms  1.87%  exp_inline (inline)
+      66ms  1.84% 78.79%       66ms  1.84%  log_inline (inline)
+       1ms 0.028% 78.82%       61ms  1.70%  __GI___clock_gettime
+      60ms  1.68% 80.50%       60ms  1.68%  [[vdso]]
+         0     0% 80.50%       59ms  1.65%  VecMDot
+       4ms  0.11% 80.61%       59ms  1.65%  VecMXDot_Private
+         0     0% 80.61%       57ms  1.59%  VecDuplicate
+       7ms   0.2% 80.80%       56ms  1.56%  VecCopy
+       9ms  0.25% 81.06%       53ms  1.48%  PetscLogEventEndDefault
+      52ms  1.45% 82.51%       52ms  1.45%  ddot_
+       3ms 0.084% 82.59%       45ms  1.26%  PetscLogEventBeginDefault
+      43ms  1.20% 83.79%       43ms  1.20%  [libm.so.6]
+         0     0% 83.79%       40ms  1.12%  VecDot
+      37ms  1.03% 84.83%       38ms  1.06%  VecMDot_Seq
+      37ms  1.03% 85.86%       37ms  1.03%  TimeStepper::CalculateNextTime
+         0     0% 85.86%       36ms  1.01%  CxxTest::RealWorldDescription::setUp
+         0     0% 85.86%       36ms  1.01%  PMPI_Init_thread
+         0     0% 85.86%       36ms  1.01%  PetscInitialize
+         0     0% 85.86%       36ms  1.01%  PetscSetup::setUpWorld
+         0     0% 85.86%       36ms  1.01%  PetscSetupUtils::CommonSetup
+         0     0% 85.86%       36ms  1.01%  PetscSetupUtils::InitialisePetsc
+         0     0% 85.86%       36ms  1.01%  ompi_mpi_init
+         0     0% 85.86%       35ms  0.98%  VecDot_Seq
+         0     0% 85.86%       35ms  0.98%  VecXDot_Seq_Private.constprop.0
+         0     0% 85.86%       33ms  0.92%  <unknown>
+         0     0% 85.86%       33ms  0.92%  VecDuplicate_Seq
+       1ms 0.028% 85.89%       32ms  0.89%  VecMAXPY
+         0     0% 85.89%       30ms  0.84%  PetscMemcpy (inline)
+       9ms  0.25% 86.14%       30ms  0.84%  TimeStepper::TimeStepper
+       1ms 0.028% 86.17%       30ms  0.84%  VecDestroy
+      30ms  0.84% 87.01%       30ms  0.84%  __memcpy_avx512_unaligned_erms
+         0     0% 87.01%       29ms  0.81%  orte_init
+       8ms  0.22% 87.23%       26ms  0.73%  TimeStepper::AdvanceOneTimeStep
+       4ms  0.11% 87.34%       24ms  0.67%  AbstractCardiacCell::SetVoltage (partial-inline)
+      17ms  0.47% 87.82%       24ms  0.67%  AbstractIvpOdeSolver::SolveAndUpdateStateVariable
+       1ms 0.028% 87.85%       24ms  0.67%  VecDuplicate_MPI
+       1ms 0.028% 87.87%       24ms  0.67%  VecNorm
+         0     0% 87.87%       24ms  0.67%  hwloc_topology_load
+       1ms 0.028% 87.90%       23ms  0.64%  VecAXPY
+       1ms 0.028% 87.93%       23ms  0.64%  VecCopy_Seq (partial-inline)
+       1ms 0.028% 87.96%       23ms  0.64%  hwloc_linux_get_tid_last_cpu_location
+         0     0% 87.96%       22ms  0.61%  VecCreate
+         0     0% 87.96%       22ms  0.61%  VecNorm_Seq
+      22ms  0.61% 88.57%       22ms  0.61%  [libchaste_ode.so]
+       2ms 0.056% 88.63%       21ms  0.59%  PetscMallocA
+      20ms  0.56% 89.19%       21ms  0.59%  VecMAXPY_Seq
+      21ms  0.59% 89.77%       21ms  0.59%  __ieee754_log_fma
+       1ms 0.028% 89.80%       19ms  0.53%  PetscMallocAlign
+         0     0% 89.80%       19ms  0.53%  VecSetType
