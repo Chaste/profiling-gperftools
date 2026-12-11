@@ -1,0 +1,56 @@
+File: Test3dBidomainProblemForEfficiency
+Type: cpu
+Showing nodes accounting for 9538ms, 92.89% of 10268ms total
+Dropped 419 nodes (cum <= 51.34ms)
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%    10262ms 99.94%  __libc_start_call_main
+         0     0%     0%    10262ms 99.94%  __libc_start_main_impl
+         0     0%     0%    10262ms 99.94%  _start
+         0     0%     0%    10260ms 99.92%  CxxTest::ErrorFormatter::run (inline)
+         0     0%     0%    10260ms 99.92%  CxxTest::TestRunner::runAllTests (inline)
+         0     0%     0%    10260ms 99.92%  CxxTest::TestRunner::runWorld (inline)
+         0     0%     0%    10260ms 99.92%  main
+         0     0%     0%    10221ms 99.54%  CxxTest::TestRunner::runSuite (inline)
+         0     0%     0%    10221ms 99.54%  CxxTest::TestRunner::runTest (inline)
+         0     0%     0%    10221ms 99.54%  Test3dBidomainProblemForEfficiency::TestBidomain3d
+         0     0%     0%    10215ms 99.48%  AbstractCardiacProblem::Solve
+         0     0%     0%    10201ms 99.35%  AbstractDynamicLinearPdeSolver::Solve
+       7ms 0.068% 0.068%     8284ms 80.68%  AbstractCardiacTissue::SolveCellSystems
+      15ms  0.15%  0.21%     7524ms 73.28%  AbstractCardiacCell::ComputeExceptVoltage
+      79ms  0.77%  0.98%     7424ms 72.30%  AbstractOneStepIvpOdeSolver::InternalSolve
+     736ms  7.17%  8.15%     6891ms 67.11%  EulerIvpOdeSolver::CalculateNextYValue
+    2139ms 20.83% 28.98%     6100ms 59.41%  CellLuoRudy1991FromCellML::EvaluateYDerivatives
+    1256ms 12.23% 41.22%     3557ms 34.64%  __GI___exp
+    2018ms 19.65% 60.87%     2031ms 19.78%  __ieee754_exp_fma
+         0     0% 60.87%     1517ms 14.77%  LinearSystem::Solve
+         0     0% 60.87%     1492ms 14.53%  KSPSolve
+       2ms 0.019% 60.89%     1492ms 14.53%  KSPSolve_Private
+       2ms 0.019% 60.91%     1475ms 14.37%  KSPSolve_SYMMLQ
+         0     0% 60.91%      975ms  9.50%  MatMult
+      78ms  0.76% 61.67%      975ms  9.50%  MatMult_SeqAIJ
+     895ms  8.72% 70.38%      900ms  8.77%  MatMult_SeqAIJ_Inode (inline)
+         0     0% 70.38%      681ms  6.63%  PCApply
+         0     0% 70.38%      680ms  6.62%  PCApply_BJacobi_Singleblock
+      19ms  0.19% 70.57%      603ms  5.87%  AbstractCardiacTissue::UpdateCaches (inline)
+       1ms 0.0097% 70.58%      598ms  5.82%  KSPSolve_PREONLY (partial-inline)
+         0     0% 70.58%      568ms  5.53%  MatSolve
+     566ms  5.51% 76.09%      568ms  5.53%  MatSolve_SeqSBAIJ_1_NaturalOrdering
+         0     0% 76.09%      568ms  5.53%  PCApply_ICC
+     228ms  2.22% 78.31%      560ms  5.45%  CellLuoRudy1991FromCellML::GetIIonic
+         0     0% 78.31%      484ms  4.71%  KSP_PCApply.lto_priv.18
+     429ms  4.18% 82.49%      429ms  4.18%  [libchaste_heart.so]
+      12ms  0.12% 82.61%      376ms  3.66%  BidomainSolver::SetupLinearSystem
+     293ms  2.85% 85.46%      293ms  2.85%  [libm.so.6]
+         0     0% 85.46%      253ms  2.46%  KSPConvergedDefault
+         0     0% 85.46%      240ms  2.34%  KSP_PCApply (partial-inline)
+      85ms  0.83% 86.29%      235ms  2.29%  TimeStepper::AdvanceOneTimeStep
+       6ms 0.058% 86.35%      176ms  1.71%  std::pow (inline)
+      12ms  0.12% 86.46%      166ms  1.62%  __pow
+     160ms  1.56% 88.02%      160ms  1.56%  TimeStepper::CalculateNextTime
+      12ms  0.12% 88.14%      153ms  1.49%  __ieee754_pow_fma
+     148ms  1.44% 89.58%      148ms  1.44%  __ieee754_log_fma
+      78ms  0.76% 90.34%      127ms  1.24%  CellLuoRudy1991FromCellML::VerifyStateVariables
+     125ms  1.22% 91.56%      125ms  1.22%  [libchaste_ode.so]
+      76ms  0.74% 92.30%       76ms  0.74%  log_inline (inline)
+       2ms 0.019% 92.32%       71ms  0.69%  MatNullSpaceRemove
+      59ms  0.57% 92.89%       64ms  0.62%  exp_inline (inline)
