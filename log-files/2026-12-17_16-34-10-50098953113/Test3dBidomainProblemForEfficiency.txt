@@ -1,0 +1,63 @@
+File: Test3dBidomainProblemForEfficiency
+Type: cpu
+Showing nodes accounting for 8319ms, 90.37% of 9205ms total
+Dropped 479 nodes (cum <= 46.02ms)
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%     9199ms 99.93%  __libc_start_call_main
+         0     0%     0%     9199ms 99.93%  __libc_start_main_impl
+         0     0%     0%     9199ms 99.93%  _start
+         0     0%     0%     9197ms 99.91%  CxxTest::ErrorFormatter::run (inline)
+         0     0%     0%     9197ms 99.91%  CxxTest::TestRunner::runAllTests (inline)
+         0     0%     0%     9197ms 99.91%  CxxTest::TestRunner::runWorld (inline)
+         0     0%     0%     9197ms 99.91%  main
+         0     0%     0%     9159ms 99.50%  CxxTest::TestRunner::runSuite (inline)
+         0     0%     0%     9159ms 99.50%  CxxTest::TestRunner::runTest (inline)
+         0     0%     0%     9159ms 99.50%  Test3dBidomainProblemForEfficiency::TestBidomain3d
+       1ms 0.011% 0.011%     9152ms 99.42%  AbstractCardiacProblem::Solve
+       4ms 0.043% 0.054%     9138ms 99.27%  AbstractDynamicLinearPdeSolver::Solve
+      19ms  0.21%  0.26%     7601ms 82.57%  AbstractCardiacTissue::SolveCellSystems
+      21ms  0.23%  0.49%     6891ms 74.86%  AbstractCardiacCell::ComputeExceptVoltage
+      96ms  1.04%  1.53%     6728ms 73.09%  AbstractOneStepIvpOdeSolver::InternalSolve
+     458ms  4.98%  6.51%     6256ms 67.96%  EulerIvpOdeSolver::CalculateNextYValue
+    1632ms 17.73% 24.24%     5706ms 61.99%  CellLuoRudy1991FromCellML::EvaluateYDerivatives
+    2035ms 22.11% 46.34%     3906ms 42.43%  __GI___exp
+    1456ms 15.82% 62.16%     1751ms 19.02%  __ieee754_exp_fma
+       2ms 0.022% 62.18%     1283ms 13.94%  LinearSystem::Solve
+         0     0% 62.18%     1235ms 13.42%  KSPSolve
+       2ms 0.022% 62.21%     1235ms 13.42%  KSPSolve_Private
+       4ms 0.043% 62.25%     1203ms 13.07%  KSPSolve_SYMMLQ
+       3ms 0.033% 62.28%      777ms  8.44%  PCApply
+         0     0% 62.28%      773ms  8.40%  PCApply_BJacobi_Singleblock
+         0     0% 62.28%      681ms  7.40%  KSPSolve_PREONLY (partial-inline)
+       2ms 0.022% 62.30%      655ms  7.12%  MatSolve
+         0     0% 62.30%      655ms  7.12%  PCApply_ICC
+     649ms  7.05% 69.35%      653ms  7.09%  MatSolve_SeqSBAIJ_1_NaturalOrdering
+       9ms 0.098% 69.45%      586ms  6.37%  AbstractCardiacTissue::UpdateCaches (inline)
+       2ms 0.022% 69.47%      567ms  6.16%  KSP_PCApply.lto_priv.18
+     187ms  2.03% 71.50%      545ms  5.92%  CellLuoRudy1991FromCellML::GetIIonic
+       1ms 0.011% 71.52%      358ms  3.89%  MatMult
+      65ms  0.71% 72.22%      357ms  3.88%  MatMult_SeqAIJ
+     291ms  3.16% 75.38%      296ms  3.22%  MatMult_SeqAIJ_Inode (inline)
+         0     0% 75.38%      268ms  2.91%  KSPConvergedDefault
+         0     0% 75.38%      247ms  2.68%  KSP_PCApply (partial-inline)
+      44ms  0.48% 75.86%      206ms  2.24%  BidomainSolver::SetupLinearSystem
+     145ms  1.58% 77.44%      187ms  2.03%  top12 (inline)
+       1ms 0.011% 77.45%      185ms  2.01%  std::pow (inline)
+      20ms  0.22% 77.66%      184ms  2.00%  __pow
+      86ms  0.93% 78.60%      180ms  1.96%  TimeStepper::AdvanceOneTimeStep
+     173ms  1.88% 80.48%      173ms  1.88%  __ieee754_log_fma
+     164ms  1.78% 82.26%      164ms  1.78%  [libchaste_heart.so]
+      22ms  0.24% 82.50%      164ms  1.78%  __ieee754_pow_fma
+     156ms  1.69% 84.19%      156ms  1.69%  asuint64 (inline)
+     121ms  1.31% 85.51%      121ms  1.31%  [libm.so.6]
+     108ms  1.17% 86.68%      108ms  1.17%  TimeStepper::CalculateNextTime
+      83ms   0.9% 87.58%       83ms   0.9%  log_inline (inline)
+       1ms 0.011% 87.59%       78ms  0.85%  VecDuplicate
+      75ms  0.81% 88.41%       75ms  0.81%  TimeStepper::GetNextTimeStep
+       2ms 0.022% 88.43%       71ms  0.77%  MatNullSpaceRemove
+      40ms  0.43% 88.86%       64ms   0.7%  CellLuoRudy1991FromCellML::VerifyStateVariables
+      60ms  0.65% 89.52%       60ms  0.65%  ddot_
+      25ms  0.27% 89.79%       54ms  0.59%  TimeStepper::TimeStepper
+      53ms  0.58% 90.36%       54ms  0.59%  exp_inline (inline)
+         0     0% 90.36%       51ms  0.55%  VecMDot
+       1ms 0.011% 90.37%       51ms  0.55%  VecMXDot_Private
