@@ -1,0 +1,61 @@
+File: Test3dBidomainProblemForEfficiency
+Type: cpu
+Showing nodes accounting for 9506ms, 92.91% of 10231ms total
+Dropped 429 nodes (cum <= 51.16ms)
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%    10225ms 99.94%  __libc_start_call_main
+         0     0%     0%    10225ms 99.94%  __libc_start_main_impl
+         0     0%     0%    10225ms 99.94%  _start
+         0     0%     0%    10222ms 99.91%  CxxTest::ErrorFormatter::run (inline)
+         0     0%     0%    10222ms 99.91%  CxxTest::TestRunner::runAllTests (inline)
+         0     0%     0%    10222ms 99.91%  CxxTest::TestRunner::runWorld (inline)
+         0     0%     0%    10222ms 99.91%  main
+         0     0%     0%    10182ms 99.52%  CxxTest::TestRunner::runSuite (inline)
+         0     0%     0%    10182ms 99.52%  CxxTest::TestRunner::runTest (inline)
+         0     0%     0%    10182ms 99.52%  Test3dBidomainProblemForEfficiency::TestBidomain3d
+         0     0%     0%    10176ms 99.46%  AbstractCardiacProblem::Solve
+         0     0%     0%    10165ms 99.35%  AbstractDynamicLinearPdeSolver::Solve
+       7ms 0.068% 0.068%     7583ms 74.12%  AbstractCardiacTissue::SolveCellSystems
+      16ms  0.16%  0.22%     6948ms 67.91%  AbstractCardiacCell::ComputeExceptVoltage
+      85ms  0.83%  1.06%     6842ms 66.88%  AbstractOneStepIvpOdeSolver::InternalSolve
+     582ms  5.69%  6.74%     6398ms 62.54%  EulerIvpOdeSolver::CalculateNextYValue
+    2015ms 19.70% 26.44%     5761ms 56.31%  CellLuoRudy1991FromCellML::EvaluateYDerivatives
+    1278ms 12.49% 38.93%     3425ms 33.48%  __GI___exp
+       1ms 0.0098% 38.94%     2099ms 20.52%  LinearSystem::Solve
+         0     0% 38.94%     2071ms 20.24%  KSPSolve
+         0     0% 38.94%     2071ms 20.24%  KSPSolve_Private
+       2ms  0.02% 38.96%     2042ms 19.96%  KSPSolve_SYMMLQ
+    1846ms 18.04% 57.00%     1854ms 18.12%  __ieee754_exp_fma
+       2ms  0.02% 57.02%     1200ms 11.73%  MatMult
+       2ms  0.02% 57.04%     1198ms 11.71%  MatMult_SeqAIJ
+    1190ms 11.63% 68.67%     1198ms 11.71%  MatMult_SeqAIJ_Inode (inline)
+       1ms 0.0098% 68.68%     1016ms  9.93%  PCApply
+       3ms 0.029% 68.71%     1011ms  9.88%  PCApply_BJacobi_Singleblock
+         0     0% 68.71%      885ms  8.65%  KSPSolve_PREONLY (partial-inline)
+       2ms  0.02% 68.73%      847ms  8.28%  MatSolve
+         0     0% 68.73%      847ms  8.28%  PCApply_ICC
+     842ms  8.23% 76.96%      845ms  8.26%  MatSolve_SeqSBAIJ_1_NaturalOrdering
+       1ms 0.0098% 76.97%      750ms  7.33%  KSP_PCApply.lto_priv.18
+      19ms  0.19% 77.16%      490ms  4.79%  AbstractCardiacTissue::UpdateCaches (inline)
+     182ms  1.78% 78.94%      456ms  4.46%  CellLuoRudy1991FromCellML::GetIIonic
+      24ms  0.23% 79.17%      452ms  4.42%  BidomainSolver::SetupLinearSystem
+     390ms  3.81% 82.98%      390ms  3.81%  [libchaste_heart.so]
+       1ms 0.0098% 82.99%      342ms  3.34%  KSPConvergedDefault
+         0     0% 82.99%      325ms  3.18%  KSP_PCApply (partial-inline)
+     307ms  3.00% 85.99%      307ms  3.00%  [libm.so.6]
+      85ms  0.83% 86.82%      196ms  1.92%  TimeStepper::AdvanceOneTimeStep
+       3ms 0.029% 86.85%      150ms  1.47%  std::pow (inline)
+       6ms 0.059% 86.91%      147ms  1.44%  __pow
+       8ms 0.078% 86.99%      141ms  1.38%  __ieee754_pow_fma
+      67ms  0.65% 87.65%      117ms  1.14%  CellLuoRudy1991FromCellML::VerifyStateVariables
+     113ms  1.10% 88.75%      113ms  1.10%  TimeStepper::CalculateNextTime
+       1ms 0.0098% 88.76%      101ms  0.99%  MatNullSpaceRemove
+         0     0% 88.76%       98ms  0.96%  VecDuplicate
+      98ms  0.96% 89.72%       98ms  0.96%  __ieee754_log_fma
+      91ms  0.89% 90.61%       91ms  0.89%  [libchaste_ode.so]
+      66ms  0.65% 91.25%       66ms  0.65%  log_inline (inline)
+       1ms 0.0098% 91.26%       65ms  0.64%  VecMDot
+       4ms 0.039% 91.30%       64ms  0.63%  VecMXDot_Private
+      54ms  0.53% 91.83%       63ms  0.62%  exp_inline (inline)
+      58ms  0.57% 92.40%       59ms  0.58%  VecMDot_Seq
+      53ms  0.52% 92.91%       53ms  0.52%  ddot_
